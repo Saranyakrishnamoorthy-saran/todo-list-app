@@ -1,0 +1,33 @@
+.main { 
+    text-align: center;
+    width: 400px;
+    margin: auto;
+    margin-top: 50px;
+}
+.main h2 {
+    background-color: #f08585;
+    padding: 10px;
+}
+.container input,
+.container button {
+    padding: 5px;
+    margin: 25px 5px; 
+    border-radius: 5px;
+}
+.displaycontainer p span,
+.displaycontainer p button{
+    padding: 5px;
+    margin: 8px;
+    border-radius: 5px;
+   
+}
+/* .displaycontainer p button {
+    width: 75px;
+} */
+.displaycontainer p { 
+    width: 400px;
+    background-color: #f08585;;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+}
